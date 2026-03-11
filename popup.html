@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>QR Code</h1>
+      <a href="options.html" class="settings-link" title="Settings">⚙</a>
+    </header>
+
+    <div id="error" class="error hidden">
+      <p id="errorMessage"></p>
+    </div>
+
+    <div id="content" class="content">
+      <div id="qrContainer" class="qr-container"></div>
+      <p id="preview" class="preview"></p>
+
+      <div class="actions">
+        <button id="copy" class="btn btn-primary">Copy image</button>
+        <button id="download" class="btn">Download PNG</button>
+      </div>
+    </div>
+
+    <div id="empty" class="empty hidden">
+      <p>Select text on a page, then right-click → <strong>Create QR Code</strong></p>
+    </div>
+  </div>
+
+  <script src="lib/qrcode.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text to QR - Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Text to QR</h1>
+      <p class="subtitle">Settings</p>
+    </header>
+
+    <section>
+      <h2>Format</h2>
+      <p class="hint">How to interpret selected text</p>
+      <div class="options">
+        <label>
+          <input type="radio" name="format" value="auto" checked>
+          Auto-detect (URL, WiFi, vCard, plain text)
+        </label>
+        <label>
+          <input type="radio" name="format" value="plain">
+          Plain text (encode as-is)
+        </label>
+      </div>
+    </section>
+
+    <section>
+      <h2>Size</h2>
+      <p class="hint">QR code dimensions in pixels</p>
+      <div class="size-options">
+        <label>
+          <input type="radio" name="size" value="192">
+          Small (192px)
+        </label>
+        <label>
+          <input type="radio" name="size" value="256" checked>
+          Medium (256px)
+        </label>
+        <label>
+          <input type="radio" name="size" value="320">
+          Large (320px)
+        </label>
+      </div>
+    </section>
+
+    <section>
+      <h2>Colors</h2>
+      <p class="hint">Dark and light modules</p>
+      <div class="color-row">
+        <label>
+          <span>Dark</span>
+          <input type="color" id="colorDark" value="#000000">
+          <input type="text" id="colorDarkHex" value="#000000" maxlength="7">
+        </label>
+        <label>
+          <span>Light</span>
+          <input type="color" id="colorLight" value="#ffffff">
+          <input type="text" id="colorLightHex" value="#ffffff" maxlength="7">
+        </label>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button id="save" class="btn btn-primary">Save</button>
+      <button id="reset" class="btn">Reset to defaults</button>
+    </div>
+
+    <p id="status" class="status"></p>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

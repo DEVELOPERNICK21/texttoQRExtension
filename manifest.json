@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Text to QR",
+  "description": "Select text → right-click → Create QR Code. Download, copy, or share instantly.",
+  "version": "1.0",
+  "permissions": ["contextMenus", "activeTab", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Text to QR"
+  },
+  "options_page": "options.html"
+}
